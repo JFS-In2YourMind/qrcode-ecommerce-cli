@@ -1,0 +1,22 @@
+{
+  "name": "qrcode-ecommerce-cli",
+  "version": "1.0.0",
+  "description": "Gerador de QR Codes para e-commerces (CLI em Node.js)",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/index.js --help",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "qrcode",
+    "cli",
+    "ecommerce"
+  ],
+  "author": "JFS-In2YourMind",
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.3",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
